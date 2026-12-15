@@ -1,4 +1,6 @@
 # Statistical Process Control and Process Capability Analysis (Python)
+![Control charts](01_control_charts.png)
+![Capability histogram](02_capability_histogram.png)
 
 Simulates a machining process (shaft diameter, target 25.00 mm, spec limits 24.85 to 25.15 mm), builds
 X-bar and R control charts from a stable period, detects a process shift (tool wear), and compares
@@ -18,7 +20,7 @@ python spc_analysis.py
 - Cpk fell from 1.10 to 0.74 after the shift, while Cp stayed above 1.1 (spread was unchanged; the process went off-centre)
 
 ## Outputs
-`outputs/01_control_charts.png`, `outputs/02_capability_histogram.png`, `outputs/control_signals.csv`
+`01_control_charts.png`, `02_capability_histogram.png`, `control_signals.csv`
 
 ## Tools
 Python, NumPy, pandas, matplotlib
